@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "c2ZZL+qoi2M=",
+  "success": true,
+  "projectFilePath": "C:\\Tiedostot\\C# 2x TRUE VERSION\\Cshrap-teht-v-t\\Pong\\Pong.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\s2401168\\.nuget\\packages\\raylib-cs\\7.0.2\\raylib-cs.7.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
